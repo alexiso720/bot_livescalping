@@ -1,0 +1,36 @@
+═══════════════════════════════════════════════
+  COMMANDES UTILES - BOT SCALPING
+═══════════════════════════════════════════════
+
+📂 ALLER DANS LE DOSSIER DU BOT
+   cd C:\Users\S72µ\Desktop\bot_scalping
+
+🚀 LANCER LE BOT
+   python bot_live.py
+
+🛑 ARRÊTER LE BOT
+   Ctrl+C
+
+📊 VOIR LES TRADES ENREGISTRÉS
+   python -c "import sqlite3; conn=sqlite3.connect('data/trades.db'); [print(row) for row in conn.execute('SELECT * FROM trades')]"
+
+📈 VOIR LES PARAMÈTRES APPRIS
+   python -c "import sqlite3; conn=sqlite3.connect('data/trades.db'); [print(row) for row in conn.execute('SELECT * FROM daily_params')]"
+
+📋 VOIR LES LOGS
+   notepad logs\bot_live.log
+
+🔑 MODIFIER LES CLÉS API
+   notepad .env
+
+📦 INSTALLER LES DÉPENDANCES
+   pip install python-binance pandas numpy python-dotenv requests
+
+🐍 VÉRIFIER LA VERSION PYTHON
+   python --version
+
+🌐 LIENS UTILES
+   Testnet Binance : https://testnet.binance.vision/
+   Faucet USDT    : https://testnet.binance.vision/faucet
+   Telegram Bot   : https://t.me/BotFather
+═══════════════════════════════════════════════
